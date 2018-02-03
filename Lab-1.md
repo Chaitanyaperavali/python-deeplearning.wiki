@@ -1,5 +1,6 @@
 #                                                 Lab Assignment 1
 **Author** : Chaitanya Kumar Peravalli
+
 **Configuration** 
   * Version: Python 3.6.4
   * IDE: PyCharm 
