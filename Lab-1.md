@@ -8,11 +8,9 @@
 **Objective 1:** To write a program in python that validates string against given database rules
 
 **Input** : String ex: "chaitu@!8768A"
-**Output** : result Met all criteria
+**Output** : result: Met all criteria
 
 ![](https://github.com/Chaitanyaperavali/python-deeplearning/blob/master/Lab1/docs/1.1.2.png)
-
-![](https://github.com/Chaitanyaperavali/python-deeplearning/blob/master/Lab1/docs/1.1.3.png)
 
 **Implementation**:
 Traverse through each character in a given String and its ASCII value is compared. Each rule is identified using a flag and corresponding flag is changed to 1 if value lies in ASCII range.
