@@ -61,19 +61,20 @@ It contains 3 functions, getMiddleWord(),getLongestWord(),reverseWords() each ac
 
 **Input** : list of integers ex: [1,3,-6,4,-1,2,8,-2,9]
 
-**Output** : Triplets whose sum is zero
+**Output** : 
+
+             Triplets whose sum is 'zero':
              (3, -1, -2)
              (-6, 4, 2)
              (-6, 8, -2)
 
-![](https://github.com/Chaitanyaperavali/python-deeplearning/blob/master/Lab1/docs/la1.3.PNG)
 
 **Implementation**: 
 This programs checks sum of elements in brute force method. for each element in a list we will use all possible combinations of other two elements without repetition. If sum of each combination is zero and the triplet is not already in output list, it is add. finally print list of tuples.
 
 **Code snippets**:
 
-![](https://github.com/Chaitanyaperavali/python-deeplearning/blob/master/Lab1/docs/la1.3%20snipp.PNG)
+![](https://github.com/Chaitanyaperavali/python-deeplearning/blob/master/Lab1/docs/la1.3.PNG)
 
 **Limitation** : None
 
