@@ -1,5 +1,4 @@
-                                              # Lab Assignment 1
-
+#                                                 Lab Assignment 1
 **Author** : Chaitanya Kumar Peravalli
 **Configuration** 
   * Version: Python 3.6.4
@@ -68,7 +67,7 @@ It contains 3 functions, getMiddleWord(),getLongestWord(),reverseWords() each ac
              (-6, 4, 2)
              (-6, 8, -2)
 
-https://github.com/Chaitanyaperavali/python-deeplearning/blob/master/Lab1/docs/3.in.PNG
+![](https://github.com/Chaitanyaperavali/python-deeplearning/blob/master/Lab1/docs/3.in.PNG)
 
 **Implementation**: 
 This programs checks sum of elements in brute force method. for each element in a list we will use all possible combinations of other two elements without repetition. If sum of each combination is zero and the triplet is not already in output list, it is add. finally print list of tuples.
@@ -105,5 +104,5 @@ Iterates over each student in list python and add to commonlist, if current stud
 
 **Limitation** : None
 
-**References:** www.stackoverflow.com
+**References:** www.stackoverflow.com, 
                 www.python.org
