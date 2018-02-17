@@ -1,4 +1,3 @@
-## Lab - 2
 ### 1. UMKC shop
 
 **Objective**: To create UMKC shop with a dictionary of books and prices respectively. When user query by range, list of all books available in that range has to be displayed.
