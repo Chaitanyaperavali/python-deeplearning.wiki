@@ -58,6 +58,7 @@ If contact is found in list. User can select from options to update name/number/
 ### 3. Student Enrollment System
 
 **Objective**: To design and implement student enrollment system. 
+
 **Implementation**: 
 Following Classes are created and their details are as follows
 * _System_: This class performs all operations like,
@@ -77,9 +78,11 @@ Following Classes are created and their details are as follows
 * _Course_: Add student, Grade, etc.,
 
 **Input**
+
 ![](https://github.com/Chaitanyaperavali/python-deeplearning/blob/master/Lab2/Documents/3input.PNG)
 
 **Output**
+
 ![](https://github.com/Chaitanyaperavali/python-deeplearning/blob/master/Lab2/Documents/3out.PNG)
 
 ### Most frequent item in list(Numpy)
